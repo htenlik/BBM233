@@ -1,0 +1,27 @@
+# Verilog simulation outputs
+*.vcd
+*.out
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+
+# Compiled simulation binaries
+*_sim
+simulation
+a.out
+
+# GTKWave save files
+*.gtkw
+
+# IDE files
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
